@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Flappy Bird</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas"></canvas>
+        
+        <!-- Boss UI -->
+        <div id="bossUI" class="hidden">
+            <div id="bossBarContainer">
+                <div id="bossBarLabel">MECHA CHICKEN</div>
+                <div id="bossBarTrack">
+                    <div id="bossBarFill"></div>
+                </div>
+                <div id="bossPhaseLabel">PHASE 1</div>
+            </div>
+            <div id="warningText" class="hidden"></div>
+            <div id="rocketIcon" class="hidden">🚀</div>
+        </div>
+
+        <!-- Start Screen -->
+        <div id="startScreen" class="screen">
+            <h1 class="game-title">FLAPPY<br>BIRD</h1>
+            <div class="bird-preview">
+                <canvas id="birdPreview" width="48" height="36"></canvas>
+            </div>
+            <button id="startBtn" class="btn">START</button>
+            <p class="hint">Tap / Click / Space to Flap</p>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="gameOverScreen" class="screen hidden">
+            <h2 class="game-over-title">GAME OVER</h2>
+            <div class="score-panel">
+                <div class="score-row">
+                    <span>Score</span>
+                    <span id="finalScore">0</span>
+                </div>
+                <div class="score-row best">
+                    <span>Best</span>
+                    <span id="bestScore">0</span>
+                </div>
+            </div>
+            <button id="restartBtn" class="btn">RESTART</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
